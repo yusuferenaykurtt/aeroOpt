@@ -74,6 +74,27 @@ Cessna 172 tipi bir hafif uçak referans alınarak varsayılan bileşen seti olu
 
 ---
 
+## Proje Görselleri
+
+### Web Arayüzü
+
+Kullanıcılar uçak geometrisini, bileşenleri, mühendislik kısıtlarını ve optimizasyon parametrelerini web arayüzü üzerinden yapılandırabilir.
+
+![AeroOpt Web Interface](docs/screenshots/web-interface.png)
+
+### Optimizasyon Sonuçları
+
+Optimizasyon tamamlandığında fitness skoru, ağırlık merkezi, yakıt kaynaklı CG kayması, sıcaklık ve titreşim güvenliği gibi mühendislik çıktıları raporlanır.
+
+![AeroOpt Optimization Results](docs/screenshots/optimization-results.png)
+
+### 3D Uçak Yerleşim Görselleştirmesi
+
+Optimizasyon sonucunda elde edilen bileşen yerleşimi ve hesaplanan ağırlık merkezi interaktif 3D model üzerinde incelenebilir.
+
+![AeroOpt 3D Visualization](docs/screenshots/3d-visualization.png)
+
+---
 ## Kullanılan Teknolojiler
 
 - **Python**
